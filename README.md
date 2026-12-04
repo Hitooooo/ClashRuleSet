@@ -6,13 +6,16 @@
 
 | 分流规则名称 | 说明                                                                                  |
 | ------------ | ------------------------------------------------------------------------------------- |
-| 🇺🇲 美区AI    | 需美国节点的 AI 服务，OpenAI、Claude、Grok、Perplexity、Google 服务与 Gemini 合并在此 |
+| 🔎 Google   | Google 搜索、Gmail、Drive、Gemini、Antigravity 和 AI Studio，策略组首选美国节点         |
+| 🇺🇲 美区AI    | OpenAI、Claude、Grok、Perplexity 等 AI 服务                                             |
 | 🌈 CiciAI    | 建议使用新加坡节点，确保字节海外版的 APP 和 AI 服务可正常使用                         |
 | 👨‍💻 Developer | 建议使用流量大或免费节点，各种 docker 镜像、模型文件下载专用                          |
 | 🔒 Web3      | 建议使用自建的安全节点，避免出现安全风险                                              |
 | 🫙 自定义    | 放自建节点，搭配上方分流规则使用                                                      |
 
-其他分流规则，包括 哔哩哔哩,Khan,海外媒体,Spotify,Netflix, YouTube, DisneyPlus, 游戏平台等常用规则。
+YouTube 使用独立的 `📹 Youtube` 策略组，优先匹配其专用域名。配置不启用广告拦截或应用净化。
+
+其他分流规则包括哔哩哔哩、Khan、海外媒体、Spotify、Netflix、DisneyPlus 和游戏平台等。
 
 ## 重要提醒
 
@@ -41,6 +44,6 @@ Hysteria2 协议本身确实是用 UDP 发包给服务器的（这是底层的�
 
 在订阅的 URL 上增加 config=[替换成下面 ini,或自定义]
 
-[https://raw.githubusercontent.com/szkane/ClashRuleSet/main/Clash/kclash.ini](https://raw.githubusercontent.com/szkane/ClashRuleSet/main/Clash/kclash.ini)
+[本仓库的 kclash.ini](https://raw.githubusercontent.com/Hitooooo/ClashRuleSet/main/Clash/kclash.ini)
 
-订阅地址后面增加：`&config=https%3A%2F%2Fraw.githubusercontent.com%2Fszkane%2FClashRuleSet%2Frefs%2Fheads%2Fmain%2FClash%2Fkclash.ini`
+在订阅地址后添加 `&config=https%3A%2F%2Fraw.githubusercontent.com%2FHitooooo%2FClashRuleSet%2Fmain%2FClash%2Fkclash.ini`。
